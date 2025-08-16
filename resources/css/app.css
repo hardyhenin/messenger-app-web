@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -- Styles personnalisés pour reproduire Messenger -- */
+
+/* Conteneur principal */
+.messenger-container {
+    background-color: #f0f2f5;
+}
+
+.messenger-main-wrapper {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    height: calc(100vh - 120px);
+}
+
+/* Colonne de gauche (liste des conversations) */
+.messenger-sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e4e6eb;
+}
+
+.messenger-sidebar-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e6eb;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.messenger-sidebar-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.messenger-sidebar-item:hover, .messenger-sidebar-item.active {
+    background-color: #f0f2f5;
+}
+
+.messenger-sidebar-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+}
+
+.messenger-sidebar-name {
+    font-weight: 600;
+    color: #050505;
+}
+
+.messenger-sidebar-last-message {
+    color: #65676b;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 150px;
+}
+
+/* Colonne du milieu (zone de chat) */
+.messenger-chat-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e6eb;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.messenger-chat-header-name {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.messenger-chat-body {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 20px;
+    background-color: #f0f2f5;
+}
+
+/* Bulles de chat */
+.messenger-bubble {
+    padding: 12px 16px;
+    border-radius: 20px;
+    max-width: 60%;
+    margin-bottom: 8px;
+    word-wrap: break-word;
+}
+
+.messenger-bubble-me {
+    background-color: #0084ff; /* Bleu de Messenger */
+    color: #ffffff;
+    border-bottom-right-radius: 4px; /* Coin spécial */
+}
+
+.messenger-bubble-other {
+    background-color: #e4e6eb; /* Gris de Messenger */
+    color: #000000;
+    border-bottom-left-radius: 4px; /* Coin spécial */
+}
+
+/* Champ de saisie de message */
+.messenger-input-container {
+    background-color: #ffffff;
+    padding: 8px 16px;
+    border-top: 1px solid #e4e6eb;
+}
+
+.messenger-input {
+    flex-grow: 1;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+    background-color: #f0f2f5;
+    outline: none;
+    font-size: 15px;
+}
+
+.messenger-send-btn {
+    background-color: transparent;
+    color: #0084ff;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+}
+
+.messenger-send-btn:hover {
+    background-color: #f0f2f5;
+}
+
+/* Colonne de droite (détails de la conversation) */
+.messenger-details {
+    background-color: #ffffff;
+    border-left: 1px solid #e4e6eb;
+}
